@@ -1,5 +1,6 @@
-venv/
+echo "venv/
 __pycache__/
 .env
-firebase/firebase-adminsdk.json
+firebase/
 *.pyc
+.DS_Store" > .gitignore
